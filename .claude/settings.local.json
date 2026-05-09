@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:developer.clashofclans.com)",
+      "Bash(npx create-next-app@latest *)",
+      "Bash(cp -r /c/Users/franc/Desktop/cocapp-temp/. /c/Users/franc/Desktop/COCAPP/)",
+      "Bash(rm -rf /c/Users/franc/Desktop/cocapp-temp)",
+      "Bash(npm install *)",
+      "Bash(npx shadcn@latest *)",
+      "Bash(npx prisma *)",
+      "Bash(npx tsc *)",
+      "Bash(npx ts-node *)"
+    ]
+  }
+}

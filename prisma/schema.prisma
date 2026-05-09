@@ -1,0 +1,39 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String
+  role      Role     @default(USER)
+  createdAt DateTime @default(now())
+
+  @@map("users")
+}
+
+enum Role {
+  ADMIN
+  USER
+}
+
+model AppConfig {
+  id        Int      @id @default(1)
+  clanTag   String
+  updatedAt DateTime @updatedAt
+
+  @@map("app_config")
+}
+
+model PlayerStatus {
+  playerTag String   @id
+  active    Boolean  @default(true)
+  updatedAt DateTime @updatedAt
+
+  @@map("player_statuses")
+}
